@@ -118,4 +118,5 @@
 ## Datasets Available
 
 [1] Volleyball Dataset [[Link]](https://github.com/mostafa-saad/deep-activity-rec)
+[2] Awesome Tennis AI (Curated Tennis CV Models, THETIS/TenniSet/F3Set Benchmarks & Papers) [[Link]](https://github.com/Spherely/awesome-tennis-ai)
 
